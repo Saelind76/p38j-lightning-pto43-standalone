@@ -12,6 +12,9 @@
 - External flight model (P38_EFM.dll), systems, cockpit scripts and clickables.
 - Cockpit rework, textures, damage model, detachable parts, liveries and DCS integration.
 
-## To be confirmed before this is made public
+## Sounds
 
-- Origin and licence of the engine and starter sounds (Sounds/Effects).
+The engine and starter sounds come from an earlier P-38 mod of ours and we have not identified their author.
+If they are yours, please open an issue and we will credit or remove them.
+
+The source files of the parts under the GNU GPL can also be requested by opening an issue.

@@ -2,7 +2,19 @@
 
 Lockheed P-38J Lightning for DCS World, flyable, with its own external flight model and clickable cockpit. By Team PTO '43.
 
-**Beta, work in progress.** Report bugs in the Issues tab.
+## Beta: please test it
+
+The flight model is still being tested. Please try the aircraft and report any bug in the Issues tab. Thank you very much!
+
+### Known, work in progress
+
+- **Pilot:** the one you see is temporary. The final one is still to come.
+- **Pylons:** not added yet, they still have to be modelled.
+- **Flight model:** in testing.
+- Some engine failures and the X-Ray view are not finished.
+- AI aircraft do not show bullet holes.
+
+These are already known. Flight model feedback is very welcome.
 
 ## What it has
 
@@ -19,11 +31,6 @@ Lockheed P-38J Lightning for DCS World, flyable, with its own external flight mo
 
 To uninstall, delete `Mods/aircraft/P-38J-EFM`.
 
-## Known limits
-
-- AI aircraft do not show bullet holes.
-- Some engine failures and the X-Ray view are not finished.
-
 ## Credits and licence
 
-The airframe derives from the FlightGear P-38 by Emmanuel Baranger, GNU GPL v2. See CREDITS.md and COPYING.
+The airframe derives from the FlightGear P-38 by Emmanuel Baranger, GNU GPL v2. See [CREDITS.md](CREDITS.md) and [COPYING](COPYING).

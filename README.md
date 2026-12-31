@@ -8,9 +8,11 @@ The flight model is still being tested. Please try the aircraft and report any b
 
 ### Known, work in progress
 
+- **Radio / ATC:** the radio transmits, but ATC does not reply yet.
+- **Cockpit clickables:** still being refined — some cranks do not always track smoothly and certain switches can overlap each other.
+- **Flight model (EFM):** much more polished than before, but still open for testing — please report any strange behavior you find.
 - **Pilot:** the one you see is temporary. The final one is still to come.
 - **Pylons:** not added yet, they still have to be modelled.
-- **Flight model:** in testing.
 - Some engine failures and the X-Ray view are not finished.
 - AI aircraft do not show bullet holes.
 
